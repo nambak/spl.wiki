@@ -13,7 +13,7 @@ SPL은 일련의 표준 데이터 구조, 객체를 순회하는 반복기 집�
 
 ## 목차
 
-* 데이터 구조
+* [데이터 구조](https://github.com/nambak/spl/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B5%AC%EC%A1%B0)
 * 반복자
 * 인터페이스
 * 예외
