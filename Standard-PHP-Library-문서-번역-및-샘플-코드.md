@@ -1,5 +1,3 @@
-# Standard PHP Library 문서 번역 및 샘플 코드
-
 모든 문서의 내용은 [PHP 공식 사이트](https://php.net)에서 가져 왔습니다.
 
 
